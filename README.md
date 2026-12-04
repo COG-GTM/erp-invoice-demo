@@ -49,16 +49,18 @@ Trigger workflows in Windsurf with `/<workflow-name>`:
 
 ## Prerequisites
 
-- Node.js 18+ and npm
-- Angular CLI (`npm install -g @angular/cli`)
+- Node.js 18.13+ or 20.9+ and npm (the Node versions Angular 17.3 supports)
+- Git
+
+A global Angular CLI is optional: `npm start` runs the project's own Angular 17 CLI from `node_modules`. If you want a global `ng`, pin it to the project's major version with `npm install -g @angular/cli@17` (may need `sudo` on Linux). An unpinned `npm install -g @angular/cli` installs the latest CLI, which refuses to run on Node 18 or 20.
 
 ## Getting Started
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/COG-GTM/erp-invoice-demo.git
 cd erp-invoice-demo
 npm install
-ng serve
+npm start
 ```
 
 Open http://localhost:4200 in your browser.
