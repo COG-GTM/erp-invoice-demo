@@ -7,7 +7,7 @@ triggers: ["user", "model"]
 ## Setup
 
 1. Install dependencies if not already done: `npm install`
-2. Start the dev server if needed: `ng serve`
+2. Start the dev server if needed: `npm start`
 
 ## Verify
 
