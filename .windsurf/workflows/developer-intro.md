@@ -11,7 +11,7 @@ This is a workflow for fullstack Angular developers learning Windsurf. Keep the 
 
 1. Greet the developer. Explain that this training uses a simplified ERP Invoice module (Angular 17, standalone components) with intentional design debt and logic gaps planted for training exercises.
 
-2. Help the developer run the app. Set up dependencies (`npm install`) and start the dev server (`ng serve`). Point them to http://localhost:4200.
+2. Help the developer run the app. Set up dependencies (`npm install`) and start the dev server (`npm start`). Point them to http://localhost:4200.
 
 3. Give a quick tour of the codebase structure:
    - `src/tokens/` — design tokens (CSS custom properties) with a Figma spec JSON
